@@ -1,4 +1,4 @@
-export default {
+﻿{
   "compilerOptions": {
     "target": "ES2020",
     "module": "commonjs",
@@ -8,4 +8,4 @@ export default {
     "types": ["node"]
   },
   "include": ["tests/**/*.ts", "playwright.config.ts"]
-} as const;
+}
